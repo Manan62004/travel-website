@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Travels</title>
+    <link rel="stylesheet" href="travel.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <ul class="ul">
+                <li><a href="#"><img  class="img" src="airplane.png" alt="img"></a></li>
+                <div class="offer-timer">
+                    <p class="sale">Sale Ends in</p>
+                    <span class="time-box" id="hours">01</span>:
+                    <span class="time-box" id="minutes">14</span>:
+                    <span class="time-box" id="seconds">52</span>
+                </div>
+                <li><a id="contactus" class="contact" href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <h1 class="hero-h1">ADVENTURE AWAITS</h1>
+            <h3 class="hero-h3">Explore the World Like Never Before</h3>
+            <h1 class="make">MAKE YOURSELF AT HOME IN THE WORLD</h1>
+            
+            <div class="buttons">
+                <button id="btn" class="btn">Book your journey</button>
+                <button id="btn1" class="btn1">Explore Destinations</button>
+            </div>
+
+            <div class="form-div">
+                <form class="form">
+                    <input id="whereto" type="text" placeholder="Where to?">
+                    <input type="date">
+                    <select name="" id="">
+                        <option value="g">Traveller</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="6+">6+</option>
+                    </select>
+                    <button type="submit" class="btn-search">Search</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="next" class="next">
+            <p class="where">Where to next?</p>
+            <h1 class="popular">Popular Destinations</h1>
+
+            <div class="main-images">
+                <div class="destination1">
+                    <div class="all-img1">
+                        <div class="buttons-img">
+                        <button class="d1">2N/3D</button>
+                        <button class="off1">15% OFF</button>
+                        </div>
+                    </div>
+                    
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Shimla & Kufri Escape</h3>
+                        <p>4.9⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Shimla</li>
+                            <li>Kufri</li>
+                            <li>Mall Road</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3 class="escape">₹6,999 <span class="span">₹7,999</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destination2">
+                    <div class="all-img2">
+                        <div class="buttons-img">
+                        <button class="d1">3N/4D</button>
+                        <button class="off1">12% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Manali Snow Adventure</h3>
+                        <p>4.8⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Manali</li>
+                            <li>Solang</li>
+                            <li>Atal Tunnel</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3 class="escape">₹7,999 <span class="span">₹8,999</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination3">
+                    <div class="all-img3">
+                        <div class="buttons-img">
+                        <button class="d1">6N/7D</button>
+                        <button class="off1">18% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Spiti Valley Expedition</h3>
+                        <p>4.9⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Kaza</li>
+                            <li>Key</li>
+                            <li>Chandratal</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3 class="escape">₹14,999 <span class="span">₹17,999</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination4">
+                    <div class="all-img4">
+                        <div class="buttons-img">
+                        <button class="d1">2N/3D</button>
+                        <button class="off1">20% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Kasol & Kheerganga Trek</h3>
+                        <p>4.7⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Kasol</li>
+                            <li>Manikaran</li>
+                            <li>Tosh</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3 class="escape">₹5,499 <span class="span">₹6,999</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="destination5">
+                    <div class="all-img5">
+                        <div class="buttons-img">
+                        <button class="d1">3N/4D</button>
+                        <button class="off1">15% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Dharamshala & Triund</h3>
+                        <p>4.8⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>McLeodganj</li>
+                            <li>Triund</li>
+                            <li>Bhagsunag</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3 class="escape">₹6,999 <span class="span">₹8,299</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+                <div class="destination6">
+                    <div class="all-img6">
+                        <div class="buttons-img">
+                        <button class="d1">5N/6D</button>
+                        <button class="off1">10% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Leh Ladakh Road Trip</h3>
+                        <p>4.9⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Leh</li>
+                            <li>Nubra</li>
+                            <li>Pangong</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3  class="escape">₹11,999 <span class="span">₹12,999</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination7">
+                    <div class="all-img7">
+                        <div class="buttons-img">
+                        <button class="d1">2N/3D</button>
+                        <button class="off1">15% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3 class="escape">Dalhousie & Khajjiar</h3>
+                        <p>4.8⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Dalhousie</li>
+                            <li>Khajjiar</li>
+                            <li>Kalatop</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3 class="escape">₹6,499 <span class="span">₹7,699</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination8">
+                    <div class="all-img8">
+                        <div class="buttons-img">
+                        <button class="d1">5N/6D</button>
+                        <button class="off1">20% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3>Bir Billing Adventure</h3>
+                        <p>4.9⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Bir</li>
+                            <li>Billing</li>
+                            <li>Barot Valley</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3>₹5,999 <span class="span">₹7,499</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination9">
+                    <div class="all-img9">
+                        <div class="buttons-img">
+                        <button class="d1">5N/6D</button>
+                        <button class="off1">12% OFF</button>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <div class="rating">
+                        <h3>Jibhi & Tirthan Valley</h3>
+                        <p>4.9⭐</p>
+                        </div>
+                        <ul class="sitevisit">
+                            <li>Jibhi</li>
+                            <li>Jalori Pass</li>
+                            <li>Tirthan</li>
+                        </ul>
+
+                        <ul class="hotel">
+                            <li>🛌 Hotel</li>
+                            <li>🍴 Meals</li>
+                            <li>🚕 Cab</li>
+                            <li>📸 Sightseeing</li>
+                        </ul>
+
+                        <div class="booknow">
+                        <h3>₹7,499 <span class="span">₹8,499</span></h3>
+                        <button class="book">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="why-choose">
+            <h1 class="travel">Why Choose Wanderlust Travels?</h1>
+            <h3 class="travel1">Making your journey seamless, safe, and memorable</h3>
+
+            <div class="main-experiences">
+                <div class="experiences">
+                    <img src="https://images.unsplash.com/photo-1505778276668-26b3ff7af103?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="compass">
+                    <h3>Curated Experiences</h3>
+                    <p>Handcrafted itiearies <br>designed for every traveller.</p>
+                </div>
+
+                <div class="experiences">
+                    <img src="https://images.unsplash.com/photo-1571907483086-3c0ea40cc16d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="best">
+                    <h3>Best Price Guarantee</h3>
+                    <p>High-quality experiences at <br> the best possible value.</p>
+                </div>
+
+                <div class="experiences">
+                    <img src="https://images.unsplash.com/photo-1553775282-20af80779df7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="support">
+                    <h3>24/7 Travel Support</h3>
+                    <p>Always-on,global support <br> wherever your journey takes you.</p>
+                </div>
+
+                <div class="experiences">
+                    <img src="https://images.unsplash.com/photo-1640116565729-b5f5befc7260?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="date">
+                    <h3>Flexible Booking</h3>
+                    <p>Stress-free cancellations <br> and easy rescheduling.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="all">
+            <div class="first">
+                <img class="img" src="airplane.png" alt="airplane">
+                <h2>Wanderlust <br> Travels</h2>
+                <p>Explore the world with peace of mind <br> We curate unforgettable journeys <br> tailored just for you.</p>
+            </div>
+
+            <div class="second">
+                <h3>Quick Links</h3>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Tours</a></li>
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="third">
+                <h3>Legal/Info</h3>
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="fourth">
+                <h3 class="stay">Stay Updated</h3>
+                <p>Sign Up for our email newsletter</p>
+                <div class="footer-input">
+                <input class="input-email" type="email" placeholder="Enter your email">
+                <button class="input-subscribe">Subscribe</button>
+                </div>
+                <h4>Need Help?</h4>
+                <p>+91 787XXXXXXX</p>
+            </div>
+        </div>
+    </footer>
+
+   <div class="bookingPopup">
+
+    <div class="firtstPopup">
+        <!-- CSS Image Slider -->
+        <div class="slider-container">
+            <div class="slider-track">
+                <img class="first-image" src="https://images.unsplash.com/photo-1653844573020-71f77a0ccb8c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Spiti">
+                <img class="first-image" src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="meetings">
+                <img class="first-image" src="https://images.unsplash.com/photo-1610023926499-571d3b203226?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="adventure">
+                <!-- Seamless loop ke liye 1st image ka clone -->
+                <img class="first-image" src="https://images.unsplash.com/photo-1653844573020-71f77a0ccb8c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Spiti">
+            </div>
+        </div>
+
+        <h3 class="left-heading">Why Thousands Trust Wonderlust Travels Booking <br> Holidays</h3>
+
+        <hr>
+
+        <div class="why">
+            <p><span class="icon">🔒</span>Trusted by <br>10,000+ Agents</p>
+            <p><span class="icon">😀</span>7 Lakh+ Happy <br> Travellers</p>
+            <p><span class="icon">⭐</span>20+ Years of <br> Travel Expertise</p>
+            <p><span class="icon">🏆</span>4.5 ⭐ Google Rating <br> (7K+ Reviews)</p>
+            <p><span class="icon">💼</span>250+ Travel Experts at <br> Your Service</p>
+        </div>
+
+        <h3 class="dmc-heading">DMC Specialist for Pan India</h3>
+
+        <hr>
+
+        <div class="why-contact">
+            <h3>Contact With Us:- For Latest Travel Dates and Offers</h3>
+            <p>+91 787XXXXXXX</p>
+            <p>💬 +91 787XXXXXXX, <span>📞 1800XXXXX</span></p>
+            <p>✉️ hello@wanderlustravels.com</p>
+        </div>
+    </div>
+
+    <div class="secondPopup">
+        <button type="button" id="closePopup">✕</button>
+
+        <form>
+            <h2>Hurry! Fill Form & Get Best Travel <br> Deals</h2>
+
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-row dial-mobile-row">
+                <div class="form-group">
+                    <label for="dialcode">Dial code</label>
+                    <select id="dialcode">
+                        <option value="india">India (+91)</option>
+                        <option value="afghanistan">Afghanistan (+93)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile No</label>
+                    <input type="tel" id="mobile" placeholder="Mobile Number">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="✉️ Your Email ID">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="places">Place To Visit/Query</label>
+                    <input type="text" id="places" placeholder="Place to visit/Query">
+                </div>
+                <div class="form-group">
+                    <label for="travel">Travel Date</label>
+                    <input type="date" id="travel">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="travellers">No. Of Travellers</label>
+                <div class="form-row">
+                    <input type="number" id="travellers" placeholder="2" min="1">
+                    <input type="number" placeholder="0" min="0">
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+
+            <h1>Get Instant Response From Expert's !!</h1>
+
+            <p class="approved-text">APPROVED BY</p>
+
+            <div class="logos-footer">
+                <img src="https://images.unsplash.com/photo-1650951478368-ecc858d151e8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="tata">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ministry_of_Tourism_India.svg/1920px-Ministry_of_Tourism_India.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220329161634" alt="gov india">
+                <img src="screen.png" alt="himachal tourism">
+                <img src="https://indiadesignsystem.bombaydc.com/assets/india-designs/display/IRCTC/black.svg" alt="IRCTC">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.9Ywq1ECwv4D6O3__ljjSZgHaEm?r=0&pid=Api&h=220&P=0" alt="adtoi">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.TG7tUv9NMyM_H0oQxivDwgHaGB?r=0&pid=Api&h=220&P=0" alt="iso">
+            </div>
+        </form>
+    </div>
+
+</div>
+    <script src="travel.js"></script>
+</body>
+</html>
